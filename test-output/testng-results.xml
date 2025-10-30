@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="2" total="8" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-10-27T11:23:00 IST" name="groupingsuite" finished-at="2025-10-27T11:23:00 IST" duration-ms="97">
+    <groups>
+      <group name="regression">
+        <method signature="SignupTest.SignupByEmail()[pri:1, instance:TestNG.SignupTest@7cc0cdad]" name="SignupByEmail" class="TestNG.SignupTest"/>
+        <method signature="SignupTest.SignupByFacebook()[pri:1, instance:TestNG.SignupTest@7cc0cdad]" name="SignupByFacebook" class="TestNG.SignupTest"/>
+        <method signature="SignupTest.SignupByTwitter()[pri:1, instance:TestNG.SignupTest@7cc0cdad]" name="SignupByTwitter" class="TestNG.SignupTest"/>
+      </group> <!-- regression -->
+      <group name="sanity">
+        <method signature="LoginTest.LoginByEmail()[pri:1, instance:TestNG.LoginTest@6302bbb1]" name="LoginByEmail" class="TestNG.LoginTest"/>
+        <method signature="LoginTest.LoginByTwitter()[pri:2, instance:TestNG.LoginTest@6302bbb1]" name="LoginByTwitter" class="TestNG.LoginTest"/>
+        <method signature="LoginTest.LoginByFacebook()[pri:3, instance:TestNG.LoginTest@6302bbb1]" name="LoginByFacebook" class="TestNG.LoginTest"/>
+      </group> <!-- sanity -->
+    </groups>
+    <test started-at="2025-10-27T11:23:00 IST" name="groupingtest" finished-at="2025-10-27T11:23:00 IST" duration-ms="97">
+      <class name="TestNG.SignupTest">
+        <test-method signature="SignupByEmail()[pri:1, instance:TestNG.SignupTest@7cc0cdad]" started-at="2025-10-27T11:23:00 IST" name="SignupByEmail" finished-at="2025-10-27T11:23:00 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SignupByEmail -->
+        <test-method signature="SignupByFacebook()[pri:1, instance:TestNG.SignupTest@7cc0cdad]" started-at="2025-10-27T11:23:00 IST" name="SignupByFacebook" finished-at="2025-10-27T11:23:00 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SignupByFacebook -->
+        <test-method signature="SignupByTwitter()[pri:1, instance:TestNG.SignupTest@7cc0cdad]" started-at="2025-10-27T11:23:00 IST" name="SignupByTwitter" finished-at="2025-10-27T11:23:00 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SignupByTwitter -->
+      </class> <!-- TestNG.SignupTest -->
+      <class name="TestNG.LoginTest">
+        <test-method signature="LoginByEmail()[pri:1, instance:TestNG.LoginTest@6302bbb1]" started-at="2025-10-27T11:23:00 IST" name="LoginByEmail" finished-at="2025-10-27T11:23:00 IST" duration-ms="12" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginByEmail -->
+        <test-method signature="LoginByTwitter()[pri:2, instance:TestNG.LoginTest@6302bbb1]" started-at="2025-10-27T11:23:00 IST" name="LoginByTwitter" finished-at="2025-10-27T11:23:00 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginByTwitter -->
+        <test-method signature="LoginByFacebook()[pri:3, instance:TestNG.LoginTest@6302bbb1]" started-at="2025-10-27T11:23:00 IST" name="LoginByFacebook" finished-at="2025-10-27T11:23:00 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginByFacebook -->
+      </class> <!-- TestNG.LoginTest -->
+    </test> <!-- groupingtest -->
+  </suite> <!-- groupingsuite -->
+</testng-results>
